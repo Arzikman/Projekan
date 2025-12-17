@@ -1,0 +1,35 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Card Styling */
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+/* Button Styling */
+.btn-green {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+.btn-green:hover {
+    background-color: #43a047;
+}
+
+/* Navbar Links */
+header a {
+    color: white;
+    font-weight: 500;
+}
